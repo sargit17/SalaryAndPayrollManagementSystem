@@ -1,0 +1,23 @@
+c:\users\user\documents\visual studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\bin\Debug\Salary And Payroll Management System.exe.config
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\bin\Debug\Salary And Payroll Management System.exe
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\bin\Debug\Salary And Payroll Management System.pdb
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary And Payroll Management System.csprojResolveAssemblyReference.cache
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary_And_Payroll_Management_System.Properties.Resources.resources
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary And Payroll Management System.csproj.GenerateResource.Cache
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary And Payroll Management System.exe
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary And Payroll Management System.pdb
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary_And_Payroll_Management_System.Home.resources
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary_And_Payroll_Management_System.Advance.resources
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary_And_Payroll_Management_System.Attendance.resources
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary_And_Payroll_Management_System.Bonus.resources
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary_And_Payroll_Management_System.Employees.resources
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary_And_Payroll_Management_System.Salary.resources
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary_And_Payroll_Management_System.Login.resources
+C:\Users\User\Documents\Visual Studio 2012\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary_And_Payroll_Management_System.Register.resources
+C:\Users\ICT-PC-18\Desktop\cgd art\New folder\pro\Projects\Salary And Payroll Management System\Salary And Payroll Management System\bin\Debug\Salary And Payroll Management System.exe.config
+C:\Users\ICT-PC-18\Desktop\cgd art\New folder\pro\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary And Payroll Management System.exe
+C:\Users\ICT-PC-18\Desktop\cgd art\New folder\pro\Projects\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary And Payroll Management System.pdb
+F:\SEL\C#\As a project\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary And Payroll Management System.exe
+F:\SEL\C#\As a project\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary And Payroll Management System.pdb
+F:\SEL\C#\As a project\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary And Payroll Management System.csproj.AssemblyReference.cache
+F:\SEL\C#\As a project\Salary And Payroll Management System\Salary And Payroll Management System\obj\Debug\Salary And Payroll Management System.exe.config
